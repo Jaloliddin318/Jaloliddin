@@ -1,0 +1,2 @@
+# Jaloliddin
+Dars_jadvali
